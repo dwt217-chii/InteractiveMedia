@@ -1,0 +1,6 @@
+# Processing output
+processing/GuitarAttractorPrint/exports/*
+!processing/GuitarAttractorPrint/exports/.gitkeep
+
+# Local editor settings
+.vscode/

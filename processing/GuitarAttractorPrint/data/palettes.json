@@ -1,0 +1,29 @@
+{
+  "palettes": [
+    {
+      "name": "signal-blue",
+      "paper": "#F2EEDF",
+      "inks": ["#1D232A", "#117FD1", "#F04E3E", "#F4C028"]
+    },
+    {
+      "name": "green-press",
+      "paper": "#F0E9DB",
+      "inks": ["#202126", "#0B6B3A", "#F2D14A", "#E9E4D5"]
+    },
+    {
+      "name": "cyan-pink",
+      "paper": "#EEE9DD",
+      "inks": ["#17171C", "#27A9C4", "#EC4A71", "#F18734"]
+    },
+    {
+      "name": "black-score",
+      "paper": "#F5F0E4",
+      "inks": ["#111216", "#F5F0E4", "#E34B3F", "#E3B72E"]
+    },
+    {
+      "name": "red-blue-print",
+      "paper": "#F4EEDF",
+      "inks": ["#25292E", "#ED4B3D", "#1A7ED0", "#F1C52D"]
+    }
+  ]
+}
